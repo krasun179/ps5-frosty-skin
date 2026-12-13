@@ -19,9 +19,11 @@ body {
   align-items: center;
 }
 
-/* Main controller image - Frosty custom skin without text */
+/* Main controller image - Frosty custom skin */
+.controller.ds4,
+.controller.ps4,
 .controller.ps5 {
-  background: url('https://raw.githubusercontent.com/krasun179/ps5-frosty-skin/main/frosty-pad.png') no-repeat center / contain;
+  background: url('https://raw.githubusercontent.com/krasun179/ps5-frosty-skin/refs/heads/main/frosty-pad.png') no-repeat center / contain;
   width: 807px;
   height: 651px;
   margin-left: 0;
@@ -30,7 +32,9 @@ body {
 }
 
 /* Sticks */
-.ps5 .sticks {
+.controller.ds4 .sticks,
+.controller.ps4 .sticks,
+.controller.ps5 .sticks {
   width: 367px;
   height: 100px;
   left: 220px;
@@ -38,7 +42,9 @@ body {
   position: absolute;
 }
 
-.ps5 .stick {
+.controller.ds4 .stick,
+.controller.ps4 .stick,
+.controller.ps5 .stick {
   background: url(https://i.imgur.com/nXaGdI2.png);
   width: 100px;
   height: 100px;
@@ -46,18 +52,24 @@ body {
   transition: transform 0.05s linear;
 }
 
-.ps5 .stick.pressed {
+.controller.ds4 .stick.pressed,
+.controller.ps4 .stick.pressed,
+.controller.ps5 .stick.pressed {
   background-position: -102px 0;
   filter: drop-shadow(0 0 10px rgba(125, 211, 252, 0.9)) brightness(1.2);
 }
 
-.ps5 .stick.right {
+.controller.ds4 .stick.right,
+.controller.ps4 .stick.right,
+.controller.ps5 .stick.right {
   top: 0;
   left: 267px;
 }
 
-/* ABXY (Przyciski funkcyjne - lodowe neonowe podświetlenie po wciśnięciu) */
-.ps5 .abxy {
+/* ABXY / Face buttons (lodowe neonowe podświetlenie po wciśnięciu) */
+.controller.ds4 .abxy,
+.controller.ps4 .abxy,
+.controller.ps5 .abxy {
   width: 181px;
   height: 181px;
   left: 573px;
@@ -65,7 +77,9 @@ body {
   position: absolute;
 }
 
-.ps5 .button {
+.controller.ds4 .button,
+.controller.ps4 .button,
+.controller.ps5 .button {
   background: url(https://i.imgur.com/DVqDSsJ.png);
   width: 58px;
   height: 58px;
@@ -74,44 +88,57 @@ body {
   transition: opacity 0.05s ease-out, transform 0.05s ease-out, filter 0.05s ease-out;
 }
 
-.ps5 .button.pressed {
+.controller.ds4 .button.pressed,
+.controller.ps4 .button.pressed,
+.controller.ps5 .button.pressed {
   background-position-y: -59px;
   margin-top: 0;
 }
 
-/* Efekt lodowego podświetlenia dla przycisków */
-.ps5 .button.active {
+.controller.ds4 .button.active,
+.controller.ps4 .button.active,
+.controller.ps5 .button.active {
   opacity: 1;
   transform: translateY(1px);
   filter: drop-shadow(0 0 12px rgba(125, 211, 252, 0.95)) brightness(1.3);
 }
 
-.ps5 .a {
+.controller.ds4 .a,
+.controller.ps4 .a,
+.controller.ps5 .a {
   background-position: 0 0;
   left: 61px;
   top: 123px;
 }
 
-.ps5 .b {
+.controller.ds4 .b,
+.controller.ps4 .b,
+.controller.ps5 .b {
   background-position: -59px 0;
   left: 123px;
   top: 62px;
 }
 
-.ps5 .x {
+.controller.ds4 .x,
+.controller.ps4 .x,
+.controller.ps5 .x {
   background-position: -118px 0;
   left: 0px;
   top: 61px;
 }
 
-.ps5 .y {
+.controller.ds4 .y,
+.controller.ps4 .y,
+.controller.ps5 .y {
   background-position: -177px 0;
   left: 61px;
   top: 0px;
 }
 
 /* Arrows (Share / Options) */
-.ps5 .arrows {
+.controller.ds4 .arrows,
+.controller.ps4 .arrows,
+.controller.ps5 .arrows {
   left: 195px;
   top: 140px;
   width: 416px;
@@ -119,12 +146,18 @@ body {
   position: absolute;
 }
 
-.ps5 .quadrant {
+.controller.ds4 .quadrant,
+.controller.ps4 .quadrant,
+.controller.ps5 .quadrant {
   display: none;
 }
 
-.ps5 .back,
-.ps5 .start {
+.controller.ds4 .back,
+.controller.ds4 .start,
+.controller.ps4 .back,
+.controller.ps4 .start,
+.controller.ps5 .back,
+.controller.ps5 .start {
   background: url(https://i.imgur.com/YJRVQxC.png);
   width: 27px;
   height: 57px;
@@ -132,20 +165,28 @@ body {
   position: absolute;
 }
 
-.ps5 .start {
+.controller.ds4 .start,
+.controller.ps4 .start,
+.controller.ps5 .start {
   background-position: 27px 0;
   right: 0;
 }
 
-.ps5 .back.active,
-.ps5 .start.active {
+.controller.ds4 .back.active,
+.controller.ds4 .start.active,
+.controller.ps4 .back.active,
+.controller.ps4 .start.active,
+.controller.ps5 .back.active,
+.controller.ps5 .start.active {
   opacity: 1;
   transform: translateY(1px);
   filter: drop-shadow(0 0 8px rgba(125, 211, 252, 0.8)) brightness(1.2);
 }
 
 /* D-pad (Krzyżak z lodowym blaskiem) */
-.ps5 .dpad {
+.controller.ds4 .dpad,
+.controller.ps4 .dpad,
+.controller.ps5 .dpad {
   width: 144px;
   height: 144px;
   left: 71px;
@@ -153,27 +194,35 @@ body {
   position: absolute;
 }
 
-.ps5 .face {
+.controller.ds4 .face,
+.controller.ps4 .face,
+.controller.ps5 .face {
   background: url(https://i.imgur.com/hCmzXWK.png);
   position: absolute;
   opacity: 0;
   transition: opacity 0.05s ease-out, transform 0.05s ease-out;
 }
 
-.ps5 .face.active {
+.controller.ds4 .face.active,
+.controller.ps4 .face.active,
+.controller.ps5 .face.active {
   opacity: 1;
   transform: translateY(1px);
   filter: drop-shadow(0 0 12px rgba(125, 211, 252, 0.95)) brightness(1.3);
 }
 
-.ps5 .face.up {
+.controller.ds4 .face.up,
+.controller.ps4 .face.up,
+.controller.ps5 .face.up {
   background-position: 0 -68px;
   width: 52px;
   height: 63px;
   left: 46px;
 }
 
-.ps5 .face.down {
+.controller.ds4 .face.down,
+.controller.ps4 .face.down,
+.controller.ps5 .face.down {
   background-position: -54px 63px;
   width: 52px;
   height: 63px;
@@ -181,7 +230,9 @@ body {
   top: 81px;
 }
 
-.ps5 .face.left {
+.controller.ds4 .face.left,
+.controller.ps4 .face.left,
+.controller.ps5 .face.left {
   background-position: -108px -68px;
   width: 64px;
   height: 52px;
@@ -189,7 +240,9 @@ body {
   top: 47px;
 }
 
-.ps5 .face.right {
+.controller.ds4 .face.right,
+.controller.ps4 .face.right,
+.controller.ps5 .face.right {
   background-position: -175px -68px;
   width: 63px;
   height: 52px;
@@ -198,7 +251,9 @@ body {
 }
 
 /* Bumpers (L1 / R1) */
-.ps5 .bumpers {
+.controller.ds4 .bumpers,
+.controller.ps4 .bumpers,
+.controller.ps5 .bumpers {
   width: 620px;
   height: 35px;
   left: 93px;
@@ -207,7 +262,9 @@ body {
   z-index: 2;
 }
 
-.ps5 .bumper {
+.controller.ds4 .bumper,
+.controller.ps4 .bumper,
+.controller.ps5 .bumper {
   background: url(https://i.imgur.com/2YssqRT.png);
   width: 110px;
   height: 35px;
@@ -215,31 +272,43 @@ body {
   position: absolute;
 }
 
-.ps5 .bumper.active,
-.ps5 .bumper.pressed {
+.controller.ds4 .bumper.active,
+.controller.ds4 .bumper.pressed,
+.controller.ps4 .bumper.active,
+.controller.ps4 .bumper.pressed,
+.controller.ps5 .bumper.active,
+.controller.ps5 .bumper.pressed {
   opacity: 1;
   transform: translateY(1px);
   filter: drop-shadow(0 0 10px rgba(125, 211, 252, 0.9)) brightness(1.2);
 }
 
-.ps5 .bumper.left {
+.controller.ds4 .bumper.left,
+.controller.ps4 .bumper.left,
+.controller.ps5 .bumper.left {
   left: 0;
 }
 
-.ps5 .bumper.right {
+.controller.ds4 .bumper.right,
+.controller.ps4 .bumper.right,
+.controller.ps5 .bumper.right {
   right: 0;
   background-position: 0 0;
   transform: scaleX(-1);
   transform-origin: center;
 }
 
-.ps5 .bumper.right.pressed {
+.controller.ds4 .bumper.right.pressed,
+.controller.ps4 .bumper.right.pressed,
+.controller.ps5 .bumper.right.pressed {
   background-position: 0 -36px;
   transform: scaleX(-1);
 }
 
 /* Triggers (L2 / R2) */
-.ps5 .triggers {
+.controller.ds4 .triggers,
+.controller.ps4 .triggers,
+.controller.ps5 .triggers {
   width: 619px;
   height: 108px;
   left: 94px;
@@ -248,7 +317,9 @@ body {
   z-index: 1;
 }
 
-.ps5 .trigger {
+.controller.ds4 .trigger,
+.controller.ps4 .trigger,
+.controller.ps5 .trigger {
   background: url(https://i.imgur.com/LsxmGBD.png);
   width: 111px;
   height: 108px;
@@ -257,17 +328,25 @@ body {
   top: 0;
 }
 
-.ps5 .trigger.active,
-.ps5 .trigger.pressed {
+.controller.ds4 .trigger.active,
+.controller.ds4 .trigger.pressed,
+.controller.ps4 .trigger.active,
+.controller.ps4 .trigger.pressed,
+.controller.ps5 .trigger.active,
+.controller.ps5 .trigger.pressed {
   opacity: 1;
   filter: drop-shadow(0 0 12px rgba(125, 211, 252, 0.95)) brightness(1.25);
 }
 
-.ps5 .trigger.left {
+.controller.ds4 .trigger.left,
+.controller.ps4 .trigger.left,
+.controller.ps5 .trigger.left {
   left: 0;
 }
 
-.ps5 .trigger.right {
+.controller.ds4 .trigger.right,
+.controller.ps4 .trigger.right,
+.controller.ps5 .trigger.right {
   background-position: -113px 0;
   right: 0;
 }
@@ -278,7 +357,9 @@ body {
 }
 
 /* Touchpad indicator - frosty cyan glow */
-.ps5 .touchpad {
+.controller.ds4 .touchpad,
+.controller.ps4 .touchpad,
+.controller.ps5 .touchpad {
   position: absolute;
   left: 380px;
   top: 200px;
@@ -292,19 +373,23 @@ body {
   z-index: 3;
 }
 
-.ps5 .touchpad.active {
+.controller.ds4 .touchpad.active,
+.controller.ps4 .touchpad.active,
+.controller.ps5 .touchpad.active {
   opacity: 1;
   transform: translateY(1px);
 }
 
 /* PS button indicator */
-.ps5 .ps {
+.controller.ds4 .ps,
+.controller.ps4 .ps,
+.controller.ps5 .ps {
   position: absolute;
   left: 373px;
   top: 345px;
   width: 60px;
   height: 60px;
-  background-image: url('https://raw.githubusercontent.com/krasun179/ps5-frosty-skin/main/PS_Color.png');
+  background-image: url('https://raw.githubusercontent.com/krasun179/ps5-frosty-skin/refs/heads/main/PS_Color.png');
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -313,7 +398,9 @@ body {
   z-index: 3;
 }
 
-.ps5 .ps.active {
+.controller.ds4 .ps.active,
+.controller.ps4 .ps.active,
+.controller.ps5 .ps.active {
   opacity: 1;
   transform: translateY(1px);
   filter: drop-shadow(0 0 10px rgba(125, 211, 252, 0.9));
